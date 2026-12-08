@@ -1,0 +1,62 @@
+{
+  "format": "antigem-pet-index",
+  "format_version": 1,
+  "repository": "abhinavraj-og/clawd-meter",
+  "name": "Clawd Meter",
+  "description": "Custom Clawd pixel mascot pack for AntiGem & dsh-Go with a minimal 0%\u2013100% progress HUD and white laptop.",
+  "pets": [
+    {
+      "id": "clawd-meter",
+      "name": "Clawd Meter",
+      "version": "1.0.0",
+      "description": "Clawd, the Claude Code mascot, upgraded with a minimal pixel Progress HUD (0%\u2013100% done vs remaining) and a white laptop across thinking and working states.",
+      "authors": [
+        {
+          "name": "Abhinav Raj",
+          "github": "abhinavraj-og"
+        }
+      ],
+      "license": "MIT",
+      "tags": [
+        "claude-code",
+        "clawd",
+        "pixel-art",
+        "hud",
+        "progress"
+      ],
+      "emoji": "\ud83e\udd80",
+      "source": "https://github.com/abhinavraj-og/clawd-meter/tree/main/pets/clawd-meter",
+      "min_app": "",
+      "pixel_art": true,
+      "animations": 27,
+      "frames": 769,
+      "states": [
+        "idle",
+        "thinking",
+        "working",
+        "juggling",
+        "sweeping",
+        "notification",
+        "attention",
+        "error",
+        "sleeping",
+        "waking"
+      ],
+      "reactions": [
+        "tapLeft",
+        "tapRight",
+        "tickle",
+        "annoyed",
+        "drag"
+      ],
+      "preview": "pets/clawd-meter/preview.png",
+      "preview_sha256": "f5996906e5f41341906b885a3774e29248df3e97505205e12890a5d9fd05aeae",
+      "preview_commit": "",
+      "zip": "dist/clawd-meter.zip",
+      "size": 53731,
+      "sha256": "faf706520c4691c20833b8fb553451bfa5fbf27118f7aebf03ecddd9246aedd3",
+      "commit": "",
+      "updated": "2026-12-08T23:36:12+05:30"
+    }
+  ]
+}
