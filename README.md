@@ -15,7 +15,7 @@ A custom **Claude Code mascot (Clawd)** picture pet pack for **AntiGem** and **d
 > **Note**: AntiGem's pet format emits discrete agent states (`thinking`, `working`, `attention`, etc.) rather than live task completion numbers, so the `0%–100%` HUD operates as a visual stage loop.
 
 ## Install in AntiGem
-1. **Import ZIP directly**: Download [`dist/clawd-meter.zip`](dist/clawd-meter.zip) and import it via **Settings → Pets → Import a pack** (or via `pet_import` in `pet_mcp`).
+1. **Download from GitHub Releases (Recommended)**: Grab `clawd-meter.zip` from the [Latest Release](https://github.com/abhinavraj-og/clawd-meter/releases/latest) (or [`dist/clawd-meter.zip`](dist/clawd-meter.zip)) and import it via **Settings → Pets → Import a pack** (or via `pet_import` in `pet_mcp`).
 2. **Add as a Pet Store Source**: Add `abhinavraj-og/clawd-meter` in AntiGem's Pet Store (uses [`index.json`](index.json)).
 
 ## Repository Contents
